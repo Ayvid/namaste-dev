@@ -1,0 +1,14 @@
+What is Emmet?
+
+It is a toolkit which has a feature to provide shortcuts to ease developers life
+● Difference between a Library and Framework?
+Library can be used anywhere quickly with not much of a change , but framework may new multiple download.
+Library we are the owner of the change , however Framework is where the structure itself decides 
+when to run what and accoring to its own framework alignment.
+● What is CDN? Why do we use it?
+
+● Why is React known as React?
+● What is crossorigin in script tag?
+● What is diference between React and ReactDOM
+● What is difference between react.development.js and react.production.js files via CDN?
+● What is async and defer? - see my Youtube video ;)
